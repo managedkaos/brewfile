@@ -3,6 +3,7 @@ tap "c-bata/kube-prompt", trusted: true
 tap "dart-lang/dart", trusted: true
 tap "furtidev/pub", trusted: true
 tap "gofireflyio/aiac", trusted: true
+tap "homebrew/core"
 tap "humansignal/tap", trusted: true
 tap "jenkins-x/jx", trusted: true
 tap "lucagrulla/tap", trusted: true

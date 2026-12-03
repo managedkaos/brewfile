@@ -3,6 +3,7 @@ tap "c-bata/kube-prompt", trusted: true
 tap "dart-lang/dart", trusted: true
 tap "furtidev/pub", trusted: true
 tap "gofireflyio/aiac", trusted: true
+tap "homebrew/core"
 tap "humansignal/tap", trusted: true
 tap "jenkins-x/jx", trusted: true
 tap "lucagrulla/tap", trusted: true
@@ -56,8 +57,6 @@ brew "bash-completion@2"
 brew "bash-git-prompt"
 # Preexec and precmd functions for Bash (like Zsh)
 brew "bash-preexec"
-# Cryptography and SSL/TLS Toolkit
-brew "openssl@3"
 # Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
 # Bash Automated Testing System
@@ -78,6 +77,8 @@ brew "checkmake"
 brew "chrome-cli"
 # Ruby environment tool
 brew "chruby"
+# Checks CloudFormation templates for compliance using a declarative syntax
+brew "cloudformation-guard"
 # GNU File, Shell, and Text utilities
 brew "coreutils"
 # Command-line csv viewer
@@ -90,8 +91,6 @@ brew "ddgr"
 brew "delve"
 # Secure runtime for JavaScript and TypeScript
 brew "deno"
-# Utility to replace problematic characters in filenames
-brew "detox"
 # Load/unload environment variables based on $PWD
 brew "direnv"
 # Command-line tool for DigitalOcean
@@ -118,6 +117,8 @@ brew "eslint"
 brew "exiftool"
 # XML 1.0 parser
 brew "expat", link: true
+# Cryptography and SSL/TLS Toolkit
+brew "openssl@3"
 # Modern, maintained replacement for ls
 brew "eza"
 # Modern, colorful directory listing tool for the command-line
@@ -202,6 +203,8 @@ brew "herdr"
 brew "htmltest"
 # Improved top (interactive process viewer)
 brew "htop"
+# Apache HTTP server
+brew "httpd"
 # User-friendly cURL replacement (command-line HTTP client)
 brew "httpie"
 # Configurable static site generator
@@ -238,6 +241,8 @@ brew "kwok"
 brew "lazydocker"
 # Simple terminal UI for git commands
 brew "lazygit"
+# Postgres C API library
+brew "libpq", link: true
 # C XSLT library for GNOME
 brew "libxslt"
 # CLI for the Linode API
@@ -329,8 +334,6 @@ brew "python-filelock"
 # Python package for determining appropriate platform-specific dirs
 brew "python-platformdirs"
 # Interpreted, interactive, object-oriented programming language
-brew "python@3.10"
-# Interpreted, interactive, object-oriented programming language
 brew "python@3.11"
 # Interpreted, interactive, object-oriented programming language
 brew "python@3.12"
@@ -384,8 +387,6 @@ brew "television"
 brew "telnet"
 # Tool to generate documentation from Terraform modules
 brew "terraform-docs"
-# Linter for Terraform files
-brew "tflint"
 # Command-line tool to switch between Terraform versions
 brew "tfswitch"
 # Code-search similar to ack
@@ -450,6 +451,8 @@ brew "furtidev/pub/srt-linter"
 brew "gofireflyio/aiac/aiac"
 # The best way to tail AWS Cloudwatch Logs from your terminal
 brew "lucagrulla/tap/cw"
+# Tools for working with web browsers on macOS
+brew "managedkaos/tap/browsers", trusted: true
 # Store, retrieve, and search markdown-formatted reference files
 brew "managedkaos/tap/recall", trusted: true
 # Rename files and directories to replace problematic characters, with undo
@@ -468,6 +471,8 @@ cask "antigravity"
 cask "antigravity-cli"
 # AI Coding Agent IDE
 cask "antigravity-ide"
+# Chromium-based web browser with a vertical tab sidebar
+cask "ardia"
 # Tool to flash OS images to SD cards & USB drives
 cask "balenaetcher"
 # Compact TeX distribution as alternative to the full TeX Live / MacTeX
@@ -512,6 +517,7 @@ cask "firefox"
 cask "firefox@developer-edition"
 # Privacy-focused Firefox-based browser
 cask "floorp"
+# Hack patched with Nerd Fonts developer icons
 cask "font-hack-nerd-font"
 # Transcribe Your Podcast
 cask "free-podcast-transcription"
@@ -555,6 +561,8 @@ cask "macvim-app"
 cask "modern-csv"
 # Knowledge base that works on top of a local folder of plain text Markdown files
 cask "obsidian"
+# Identity verification provider
+cask "okta-verify"
 # Replacement for Docker Desktop
 cask "orbstack"
 # WebKit based web browser
@@ -639,8 +647,3 @@ uv "ruff"
 uv "snowflake-cli"
 uv "uv-virtualenvwrapper"
 krew "viewnode"
-npm "@forge/cli"
-npm "firebase-tools"
-npm "generator-bitbucket-pipe"
-npm "json-server"
-npm "yo"

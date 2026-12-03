@@ -2,12 +2,15 @@
 
 ```bash
 brew "1bartender"
+brew "detox"
 brew "gettext"
 brew "rubberband"
 brew "terraformer"
+brew "tflint"
 brew "typora"
 brew "w3m"
 brew "xwmx/taps/nb"
+brew "python@3.10"
 cask "amazon-workspaces"
 cask "anaconda"
 cask "apache-directory-studio"

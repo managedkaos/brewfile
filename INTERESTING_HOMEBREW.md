@@ -1,0 +1,106 @@
+---
+tags: [homebrew]
+---
+
+# Interesting Homebrew
+
+- Craft/artcraft: Video crafting engine ## Vibe Coded Replacements for Adobe Creative Cloud
+- Craft/cadcraft: Computer-aided design and drafting tool ## Vibe Coded Replacements for Adobe Creative Cloud
+- Craft/deckcraft: Presentation editor ## Vibe Coded Replacements for Adobe Creative Cloud
+- Craft/designcraft-cli: Headless DesignCraft CLI and MCP server to script, export and validate layouts ## Vibe Coded Replacements for Adobe Creative Cloud
+- Craft/designcraft: Page layout and publishing tool ## Vibe Coded Replacements for Adobe Creative Cloud
+- Craft/effectcraft: Motion graphics and visual effects compositor ## Vibe Coded Replacements for Adobe Creative Cloud
+- Craft/gridcraft: Spreadsheet editor ## Vibe Coded Replacements for Adobe Creative Cloud
+- Craft/lightcraft-cli: Headless LightCraft CLI and MCP server to develop and export photos ## Vibe Coded Replacements for Adobe Creative Cloud
+- Craft/lightcraft: Photo library manager and raw image developer ## Vibe Coded Replacements for Adobe Creative Cloud
+- Craft/pdfcraft: PDF editor ## Vibe Coded Replacements for Adobe Creative Cloud
+- Craft/soundcraft: Digital audio workstation ## Vibe Coded Replacements for Adobe Creative Cloud
+- Craft/vectorcraft-cli: Headless VectorCraft CLI and MCP server to convert, inspect and script artwork ## Vibe Coded Replacements for Adobe Creative Cloud
+- Craft/vectorcraft: Vector editor ## Vibe Coded Replacements for Adobe Creative Cloud
+- Craft/wordcraft-cli: Headless WordCraft CLI and MCP server to convert, inspect and script documents ## Vibe Coded Replacements for Adobe Creative Cloud
+- Craft/wordcraft: Word processor ## Vibe Coded Replacements for Adobe Creative Cloud
+- anicraft: 2D animation editor
+- apicula: Open source tools for Gowin FPGAs
+- ardia: Chromium-based web browser with a vertical tab sidebar
+- atomgit-cli: Command-line interface for AtomGit
+- avec: Email client for Gmail
+- bashly: Bash command-line framework and CLI generator
+- biscotti: Private meeting transcription
+- blick: Video editor
+- calyx: Terminal for running and supervising coding agents
+- capso: Screenshot and screen recording tool
+- cyd: Archive and delete your data on social media platforms
+- davit: GUI for Apple's container CLI
+- deja-vu: Local searchable memory over the session histories of coding agents
+- dep-scan: Security and risk audit tool for project dependencies and container images
+- devtools: Collection of developer utilities
+- diri: Terminal workspace for running coding agents in parallel
+- drydock: Dashboard for a fleet of Git repositories
+- easymac-cleaner: Cleaning, privacy, and system optimisation utility
+- emeraldian: Terminal UI for Obsidian vaults, with a graph and an assistant
+- ffmpeg@8: Play, record, convert, and stream select audio and video codecs
+- figcraft: Interface design and prototyping tool
+- filmcraft-cli: Headless FilmCraft CLI and MCP server to edit, render and export video projects
+- fusesoc: Package manager and build abstraction tool for HDL code
+- genoffice: Open-source AI office suite
+- ghostex: Workspace for running and reviewing multiple CLI coding agents
+- gitea-cli: Official command-line tool for Gitea
+- gitea-importer: CLI to migrate repositories from GitHub, GitLab and Gitea into Gitea
+- glci: Run GitLab CI/CD pipelines locally
+- gpk: TUI and CLI that unifies every package manager on the system
+- homebrew-app: Homebrew's official GUI
+- jetbrains-air: Agentic development environment
+- jj: Git-compatible distributed version control system
+- jotter: Jupyter notebook TUI with Vim keys, inline plots and rendered LaTeX
+- kaku: Terminal optimised for AI coding
+- kata: Local-first, federated issue tracker for humans and coding agents
+- kero: Terminal app optimised for agents
+- kubectl-radar: Missing open-source Kubernetes UI with a built-in MCP server for AI agents
+- leaves: Text-mode disk usage visualization utility
+- levelrail: Command-line client for the Levelrail self-hosted deployment platform
+- linecast: Weather, tides, the sun, the moon, and maps, drawn for the terminal
+- markpad: Markdown viewer and editor
+- markviewer: Minimal markdown editor
+- mdhero: Markdown viewer and editor
+- nativ: Run AI models locally
+- network-weather: Network diagnostics tool
+- nextcloud-office: Desktop editors for documents, spreadsheets and presentations
+- nextpad++: Unofficial native port of Notepad++
+- nextpnr-himbaechel: Portable FPGA place and route tool for Gowin FPGAs
+- obscura: Headless browser for AI agents and web scraping
+- opendisk: Disk space analyser
+- openscreen: Screen recorder and demo video editor
+- otel-tui: Terminal OpenTelemetry viewer
+- peel: App uninstaller and disk space cleaner
+- phoenix-code: A visual editor for websites, web apps, and Markdown
+- pixcake: AI photo editing software for commercial photography
+- plane: Project management tool for tasks, sprints and docs
+- pulse: System activity monitor for CPU, memory, GPU, disk and network
+- receipts-space: Organise receipts, invoices and other documents
+- rustfs-cli: S3-compatible command-line client written in Rust
+- sabiql: Fast, safe-by-design, driverless, Vim-first DB TUI with ER diagrams
+- screendrop: Screenshot and screen recording tool
+- sidex: Code editor based on VS Code and Tauri
+- skills-manager: Manage, sync, and organise AI agent skills across coding tools
+- sofka: Kubernetes TUI, reimagined in Rust
+- switchbar: Browser and email client picker
+- tabletist: Database client for PostgreSQL, MySQL, SQLite, BigQuery and data files
+- tabularis@nightly: Lightweight database management tool
+- tailcat: Netcat-like tool over Tailscale's data plane, without its control plane
+- tapmap: Visualise network connections on an interactive world map
+- tcltls: OpenSSL extension to Tcl
+- tcp-viewer: Packet capture and inspection tool
+- telari: Markdown reader built for typography
+- tennis: Print stylish CSV tables in your terminal
+- tine: Outliner for Markdown and Org notes
+- upmd: Run tasks and dependency-aware workflows from Markdown
+- vercel: Command-line interface for Vercel
+- vi-sql: Terminal UI for SQL databases
+- vortix: Terminal UI for WireGuard and OpenVPN with live telemetry and leak guarding
+- weftcut: Video editor controlled from MCP clients
+- whosup: See what's running on your ports, and stop it. Because nobody remembers lsof -ti:8080 | xargs kill.
+- writer: Local-first Markdown editor
+- xfr: Modern network bandwidth testing with TUI
+- yandex-document: Document and spreadsheet editor
+- zentty: Terminal for agent-driven development
+- zephium: WebKit-based browser with built-in AI tools

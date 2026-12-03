@@ -59,7 +59,7 @@ prune-%: ## Prune unused Docker resources by type
 
 nocask: update upgrade ## Update Homebrew and upgrade formulas without casks
 
-atuin-sync:
+atuin-sync: ## Try to sync atuin history
 	atuin sync
 
 all: update check-uninstalled outdated upgrade casks strata ## Run full Homebrew maintenance
@@ -68,4 +68,7 @@ all: update check-uninstalled outdated upgrade casks strata ## Run full Homebrew
 	-brew cleanup
 	-brew doctor
 
-.PHONY: help descriptions outdated check-uninstalled check-secrets update upgrade casks strata backups npm prune nocask all
+interesting: ## Update the list of interesting Homebrew packages
+	cp ~/.recall/interesting-homebrew ./INTERESTING_HOMEBREW.md
+
+.PHONY: help descriptions outdated check-uninstalled check-secrets update upgrade casks strata backups npm prune nocask all interesting
