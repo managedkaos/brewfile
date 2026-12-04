@@ -1,11 +1,10 @@
 /Users/Michael.Jenkins/.Brewfile
 /Users/Michael.Jenkins/.CFUserTextEncoding
-/Users/Michael.Jenkins/.DS_Store
 /Users/Michael.Jenkins/.aspell.en.prepl
 /Users/Michael.Jenkins/.aspell.en.pws
 /Users/Michael.Jenkins/.bash_eternal_history
 /Users/Michael.Jenkins/.bash_history
-/Users/Michael.Jenkins/.bashrc
+/Users/Michael.Jenkins/Google_Drive/Dotfiles/.bashrc
 /Users/Michael.Jenkins/.gitflow_export
 /Users/Michael.Jenkins/.hgignore_global
 /Users/Michael.Jenkins/.hyper.js
@@ -15,11 +14,12 @@
 /Users/Michael.Jenkins/.profile
 /Users/Michael.Jenkins/.python_history
 /Users/Michael.Jenkins/.pythonhist
+/Users/Michael.Jenkins/.recall
 /Users/Michael.Jenkins/.serverlessrc
 /Users/Michael.Jenkins/.terraformrc
 /Users/Michael.Jenkins/.tig_history
 /Users/Michael.Jenkins/.viminfo
-/Users/Michael.Jenkins/.vimrc
+/Users/Michael.Jenkins/Google_Drive/Dotfiles/.vimrc
 /Users/Michael.Jenkins/.wget-hsts
 /Users/Michael.Jenkins/.yarnrc
 /Users/Michael.Jenkins/.z
@@ -30,7 +30,7 @@
 #/Users/Michael.Jenkins/Google_Drive
 /Users/Michael.Jenkins/Movies
 /Users/Michael.Jenkins/Music
-/Users/Michael.Jenkins/OneDrive-DisneyStreaming
-/Users/Michael.Jenkins/OneDrive-TheWaltDisneyCompany
+#/Users/Michael.Jenkins/Library/CloudStorage/OneDrive-DisneyStreaming
+#/Users/Michael.Jenkins/Library/CloudStorage/OneDrive-TheWaltDisneyCompany
 /Users/Michael.Jenkins/Pictures
-/Users/Michael.Jenkins/Screenflick
+/Users/Michael.Jenkins/Library/Application Support/com.araeliumgroup.screenflick

@@ -1,7 +1,16 @@
 #!/bin/bash
 
-# This script will backup all Zoom chat files to a specified directory.
-git -C ~/Documents/Zoom add .
-git -C ~/Documents/Zoom commit -m "Backup Zoom chats"
-git -C ~/Documents/Zoom push origin main
+set -e
 
+repo="$HOME/Documents/Zoom"
+git -C "$repo" add -- .
+
+status=0
+git -C "$repo" diff --cached --quiet || status=$?
+case "$status" in
+    0) exit 0 ;;
+    1) git -C "$repo" commit -m "Backup Zoom chats" ;;
+    *) exit "$status" ;;
+esac
+
+git -C "$repo" push origin main

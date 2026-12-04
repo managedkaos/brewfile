@@ -1,28 +1,33 @@
 #!/bin/bash
 
-function dotfiles() {
-    pwd=$(pwd)
-    git -C ${HOME}/Dotfiles pull
-    for i in $(cat ${HOME}/Dotfiles/dotfiles.txt);
-    do
-        rsync -aqz $i ${HOME}/Dotfiles;
-    done
+set -e
 
-    cd ${HOME}/Dotfiles;
+repo="$HOME/Dotfiles"
+git -C "$repo" pull
 
-    if ! git diff --ignore-space-change --minimal --color-words --exit-code;
-    then
-        git add --all;
-        if (( $# != 0 ))
-        then
-            git commit -am "$1";
-        else
-            git commit --allow-empty-message -am 'Updating dotfiles with latest changes.';
-        fi;
-        git push
-    fi;
-    rsync -aqz ${HOME}/Documents/ ${HOME}/Google_Drive/Documents/
-    cd $pwd
-}
+paths=()
+while IFS= read -r source || [ -n "$source" ]; do
+    if [[ "$source" =~ ^[[:space:]]*(#|$) ]]; then
+        continue
+    fi
+    source=${source%/}
+    rsync -aq -- "$source" "$repo/"
+    paths+=("${source##*/}")
+done < "$repo/dotfiles.txt"
 
-dotfiles
+if [ "${#paths[@]}" -gt 0 ]; then
+    git --literal-pathspecs -C "$repo" add -- "${paths[@]}"
+    status=0
+    git --literal-pathspecs -C "$repo" diff --cached --quiet -- "${paths[@]}" || status=$?
+    case "$status" in
+        0) ;;
+        1)
+            git --literal-pathspecs -C "$repo" commit --only \
+                -m "${1:-Updating dotfiles with latest changes.}" -- "${paths[@]}"
+            git -C "$repo" push
+            ;;
+        *) exit "$status" ;;
+    esac
+fi
+
+rsync -aq -- "$HOME/Documents/" "$HOME/Google_Drive/Documents/"

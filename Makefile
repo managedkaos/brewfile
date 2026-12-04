@@ -40,13 +40,23 @@ strata: ## Regenerate Brewfile category snapshots
 	grep -E "^cask" ./Brewfile | sort > ./Brewfile.casks
 	grep -E "^vsco" ./Brewfile | sort > ./Brewfile.vscode
 
-backups: ## Back up profiles, packages, dotfiles, chats, and files
+backups: ## Run profile, package, dotfile, Zoom, and Bash backups
 	time (./scripts/backup_chrome_profiles.sh && \
 	./scripts/backup_node_packages.sh && \
 	./scripts/backup_dotfiles.sh && \
 	./scripts/backup_zoom_chats.sh && \
-	./scripts/mac-backup.sh ./scripts/backup-targets.txt)
-	#./scripts/backup_bash.sh && \
+	./scripts/backup_bash.sh)
+
+PERSONAL_BACKUP_LOCATION ?= /Volumes/T7_Shield/RSYNC_BACKUP-personal
+ifeq ($(APPLY),1)
+override MAC_BACKUP_FLAGS :=
+else
+override MAC_BACKUP_FLAGS := --dry-run
+endif
+
+mac-backup: ## Preview the T7 backup (APPLY=1 to copy files)
+	./scripts/mac-backup.sh $(MAC_BACKUP_FLAGS) \
+		./scripts/backup-targets.txt "$(PERSONAL_BACKUP_LOCATION)"
 
 npm: ## Update global npm packages
 	/opt/homebrew/bin/npm update -g
@@ -71,4 +81,4 @@ all: update check-uninstalled outdated upgrade casks strata ## Run full Homebrew
 interesting: ## Update the list of interesting Homebrew packages
 	cp ~/.recall/interesting-homebrew ./INTERESTING_HOMEBREW.md
 
-.PHONY: help descriptions outdated check-uninstalled check-secrets update upgrade casks strata backups npm prune nocask all interesting
+.PHONY: help descriptions outdated check-uninstalled check-secrets update upgrade casks strata backups mac-backup npm prune nocask all interesting

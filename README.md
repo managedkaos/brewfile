@@ -31,6 +31,19 @@ Run the full Homebrew maintenance workflow with:
 make all
 ```
 
+Preview the portable backup to `/Volumes/T7_Shield/RSYNC_BACKUP-personal`,
+then apply it when you're ready.
+
+```sh
+make mac-backup
+make mac-backup APPLY=1
+```
+
+Set `PERSONAL_BACKUP_LOCATION` to use a different folder directly under
+`/Volumes/T7_Shield`. Reuse the same folder for incremental runs.
+`make backups` runs the separate profile, package, dotfile, Zoom, and Bash
+tasks, which can write to Google Drive or OneDrive and push to Git remotes.
+
 ## Make Targets
 
 | Target | Description |
@@ -43,7 +56,8 @@ make all
 | `upgrade` | Upgrade installed Homebrew formulas |
 | `casks` | Upgrade installed Homebrew casks |
 | `strata` | Regenerate Brewfile category snapshots |
-| `backups` | Back up profiles, packages, dotfiles, chats, and files |
+| `backups` | Run profile, package, dotfile, Zoom, and Bash backups |
+| `mac-backup` | Preview the T7 backup, or copy files with `APPLY=1` |
 | `npm` | Update global npm packages |
 | `prune` | Prune all unused Docker resources |
 | `prune-%` | Prune unused Docker resources by type |
