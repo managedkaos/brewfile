@@ -473,8 +473,6 @@ cask "antigravity-cli"
 cask "antigravity-ide"
 # Chromium-based web browser with a vertical tab sidebar
 cask "ardia"
-# Tool to flash OS images to SD cards & USB drives
-cask "balenaetcher"
 # Compact TeX distribution as alternative to the full TeX Live / MacTeX
 cask "basictex"
 # Text, code, and markup editor
@@ -509,6 +507,8 @@ cask "displaylink"
 cask "duckduckgo"
 # Assign keys, and then decorate and label them
 cask "elgato-stream-deck"
+# Tool to flash OS images to SD cards & USB drives
+cask "etcher"
 # Utility for customizing which browser to start
 cask "finicky"
 # Web browser

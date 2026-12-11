@@ -31,7 +31,7 @@ Run the full Homebrew maintenance workflow with:
 make all
 ```
 
-Preview the portable backup to `/Volumes/T7_Shield/RSYNC_BACKUP-personal`,
+Preview the portable backup to `/Volumes/T7_Shield/RSYNC_BACKUP`,
 then apply it when you're ready.
 
 ```sh

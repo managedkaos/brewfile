@@ -12,7 +12,21 @@ while IFS= read -r source || [ -n "$source" ]; do
     fi
     source=${source%/}
     rsync -aq -- "$source" "$repo/"
-    paths+=("${source##*/}")
+    path=${source##*/}
+    tracked=$(git --literal-pathspecs -C "$repo" ls-files -- "$path")
+    if [ -z "$tracked" ]; then
+        ignore_status=0
+        git -C "$repo" check-ignore --quiet -- "$path" || ignore_status=$?
+        case "$ignore_status" in
+            0)
+                printf 'Skipping ignored Git path: %s\n' "$path"
+                continue
+                ;;
+            1) ;;
+            *) exit "$ignore_status" ;;
+        esac
+    fi
+    paths+=("$path")
 done < "$repo/dotfiles.txt"
 
 if [ "${#paths[@]}" -gt 0 ]; then

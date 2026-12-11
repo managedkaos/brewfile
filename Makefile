@@ -41,13 +41,13 @@ strata: ## Regenerate Brewfile category snapshots
 	grep -E "^vsco" ./Brewfile | sort > ./Brewfile.vscode
 
 backups: ## Run profile, package, dotfile, Zoom, and Bash backups
-	time (./scripts/backup_chrome_profiles.sh && \
+	-time (./scripts/backup_chrome_profiles.sh && \
 	./scripts/backup_node_packages.sh && \
 	./scripts/backup_dotfiles.sh && \
 	./scripts/backup_zoom_chats.sh && \
 	./scripts/backup_bash.sh)
 
-PERSONAL_BACKUP_LOCATION ?= /Volumes/T7_Shield/RSYNC_BACKUP-personal
+PERSONAL_BACKUP_LOCATION ?= /Volumes/T7_Shield/RSYNC_BACKUP
 ifeq ($(APPLY),1)
 override MAC_BACKUP_FLAGS :=
 else
