@@ -110,16 +110,18 @@ brew "libpq", link: true
 brew "libxslt"
 brew "libyaml"
 brew "linode-cli"
-brew "llvm@17"
+brew "llvm"
 brew "lolcat"
 brew "lsd"
 brew "lucagrulla/tap/cw"
+brew "lux-cli"
 brew "lynx"
 brew "make"
 brew "managedkaos/tap/browsers", trusted: true
 brew "managedkaos/tap/recall", trusted: true
 brew "managedkaos/tap/rehab", trusted: true
 brew "maven"
+brew "mddog"
 brew "midnight-commander"
 brew "miller"
 brew "mk"

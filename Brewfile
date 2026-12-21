@@ -248,17 +248,21 @@ brew "libxslt"
 # CLI for the Linode API
 brew "linode-cli"
 # Next-gen compiler infrastructure
-brew "llvm@17"
+brew "llvm"
 # Rainbows and unicorns in your console!
 brew "lolcat"
 # Clone of ls with colorful output, file type icons, and more
 brew "lsd"
+# Luxurious package manager for Lua and Luau
+brew "lux-cli"
 # Text-based web browser
 brew "lynx"
 # Utility for directing compilation
 brew "make"
 # Java-based project management
 brew "maven"
+# GitHub-style terminal Markdown viewer with big headings, diagrams, and math
+brew "mddog"
 # Terminal-based visual file manager
 brew "midnight-commander"
 # Like sed, awk, cut, join & sort for name-indexed data such as CSV
@@ -441,7 +445,7 @@ brew "z"
 brew "zlib"
 # Tabular data swiss-army knife CLI
 brew "zsv"
-# Software to interact with Atlassian Cloud from the terminal
+# Atlassian Cloud CLI (Teamwork Graph CLI is now recommended — see caveats)
 brew "atlassian/acli/acli"
 # An interactive kubernetes client featuring auto-complete using go-prompt.
 brew "c-bata/kube-prompt/kube-prompt"
@@ -547,6 +551,8 @@ cask "kiro"
 cask "kiro-cli"
 # Free cross-platform office suite, fresh version
 cask "libreoffice"
+# Software for Logitech devices
+cask "logi-options+"
 # Provides access to camera controls
 cask "logitech-camera-settings"
 # Support for Logitech G gear
@@ -643,6 +649,8 @@ go "github.com/mgechev/revive"
 go "honnef.co/go/tools/cmd/staticcheck"
 go "github.com/go-swagger/go-swagger/cmd/swagger"
 go "github.com/RoseSecurity/terramaid"
+cargo "hello_rust"
+cargo "timer-cli"
 uv "ruff"
 uv "snowflake-cli"
 uv "uv-virtualenvwrapper"

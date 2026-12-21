@@ -58,6 +58,12 @@ mac-backup: ## Preview the T7 backup (APPLY=1 to copy files)
 	./scripts/mac-backup.sh $(MAC_BACKUP_FLAGS) \
 		./scripts/backup-targets.txt "$(PERSONAL_BACKUP_LOCATION)"
 
+vim-plugins: ## Upgrade vim-plug, Neovim plugins, and coc.nvim extensions
+	-nvim --headless "+PlugUpgrade" "+PlugUpdate --sync" "+PlugStatus" "+%print" "+CocUpdateSync" +qa
+
+rust: ## Update Rust toolchains and components (incl. rust-analyzer)
+	-rustup update
+
 npm: ## Update global npm packages
 	/opt/homebrew/bin/npm update -g
 
@@ -72,7 +78,7 @@ nocask: update upgrade ## Update Homebrew and upgrade formulas without casks
 atuin-sync: ## Try to sync atuin history
 	atuin sync
 
-all: update check-uninstalled outdated upgrade casks strata ## Run full Homebrew maintenance
+all: update check-uninstalled outdated upgrade casks strata vim-plugins rust ## Run full Homebrew maintenance
 	brew link --overwrite node
 	tldr --update
 	-brew cleanup
@@ -81,4 +87,4 @@ all: update check-uninstalled outdated upgrade casks strata ## Run full Homebrew
 interesting: ## Update the list of interesting Homebrew packages
 	cp ~/.recall/interesting-homebrew ./INTERESTING_HOMEBREW.md
 
-.PHONY: help descriptions outdated check-uninstalled check-secrets update upgrade casks strata backups mac-backup npm prune nocask all interesting
+.PHONY: help descriptions outdated check-uninstalled check-secrets update upgrade casks strata backups mac-backup vim-plugins rust npm prune nocask all interesting

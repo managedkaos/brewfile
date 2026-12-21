@@ -58,8 +58,10 @@ tasks, which can write to Google Drive or OneDrive and push to Git remotes.
 | `strata` | Regenerate Brewfile category snapshots |
 | `backups` | Run profile, package, dotfile, Zoom, and Bash backups |
 | `mac-backup` | Preview the T7 backup, or copy files with `APPLY=1` |
+| `vim-plugins` | Upgrade vim-plug, Neovim plugins, and coc.nvim extensions |
+| `rust` | Update Rust toolchains and components, including rust-analyzer |
 | `npm` | Update global npm packages |
 | `prune` | Prune all unused Docker resources |
 | `prune-%` | Prune unused Docker resources by type |
 | `nocask` | Update Homebrew and upgrade formulas without casks |
-| `all` | Run full Homebrew maintenance |
+| `all` | Run full Homebrew maintenance, including `vim-plugins` and `rust` |
