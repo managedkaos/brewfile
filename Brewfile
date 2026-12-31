@@ -5,9 +5,7 @@ tap "furtidev/pub", trusted: true
 tap "gofireflyio/aiac", trusted: true
 tap "homebrew/core"
 tap "humansignal/tap", trusted: true
-tap "jenkins-x/jx", trusted: true
 tap "lucagrulla/tap", trusted: true
-tap "manaflow-ai/cmux", trusted: { casks: ["cmux"] }
 tap "managedkaos/tap"
 tap "microsoft/git", trusted: true
 tap "microsoft/mssql-release", trusted: true
@@ -157,6 +155,8 @@ brew "git-extras"
 brew "git-gui"
 # Git extension for versioning large files
 brew "git-lfs"
+# Official command-line tool for Gitea
+brew "gitea-cli"
 # Idiomatic, lean, fast & safe pure Rust implementation of Git
 brew "gitoxide"
 # TUI Git client inspired by Magit
@@ -383,8 +383,8 @@ brew "stress-ng"
 brew "superfile"
 # CLI for generating a Software Bill of Materials from container images
 brew "syft"
-# Command-line tool to interact with Gitea servers
-brew "tea"
+# Interactive TUI for Homebrew
+brew "taproom"
 # General purpose fuzzy finder TUI
 brew "television"
 # User interface to the TELNET protocol
